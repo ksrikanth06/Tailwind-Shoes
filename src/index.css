@@ -7,4 +7,12 @@
   }
 }
 
+@layer base {
+  body {
+    body {
+      font-family: 'Nunito Sans Variable', sans-serif;
+    }
+  }
+}
+
 
